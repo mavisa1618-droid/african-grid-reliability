@@ -4,7 +4,7 @@
 
 We analyse data from the Clean Air Task Force (CATF) to help inform its *Electricity Sector Performance Scorecard* (CATF-ESPS). We look at how often the power goes out (**SAIFI**), how long outages last (**SAIDI**), and how much demand goes unmet (**ENS**), and how these relate to renewable-energy targets, GDP, grid losses, poverty and electrification.
 
-> **About this repository:** this was a team project for a statistics course at the University of Toronto. It was built in **March 2026** on the university's JupyterHub (RStudio) server and presented as a slide deck. The JupyterHub environment had no version control, so the project was **uploaded to GitHub in November 2026**. The first commit is the final presentation exactly as submitted. Later commits reorganize the code, fix errors found on review, and add tests and documentation.
+> **About this repository:** this was a team project for a statistics course at the University of Toronto. It was built in March 2026 on the university's JupyterHub (RStudio) server and presented as a slide deck. The JupyterHub environment had no version control, so the project was uploaded to GitHub in November 2026. The first commit is the final presentation exactly as submitted. Later commits reorganize the code, fix errors found on review, and add tests and documentation.
 
 ---
 
