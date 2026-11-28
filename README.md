@@ -33,7 +33,7 @@ Each team member led one question:
 **Q1: Reliability vs renewable policy ambition**
 ![Q1](figures/q1_visualization-1.png)
 
-##Q2
+## Q2
 **Q2: Outages, income, grid losses and poverty by network size**
 ![Q2](figures/q2_visualization-1.png)
 
